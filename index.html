@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Delizioso — Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Delizioso</div>
+      <nav class="nav">
+        <a href="#menu">Menu</a>
+        <a href="#reservations">Reservations</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="menuToggle" class="hamburger" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Delicious meals, unforgettable evenings</h1>
+        <p>Classic recipes & seasonal ingredients. Reserve your table or order online.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn">View Menu</a>
+          <a href="#reservations" class="btn btn-outline">Reserve</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section container">
+      <h2>Our Menu</h2>
+      <div class="filters">
+        <button class="filter active" data-cat="all">All</button>
+        <button class="filter" data-cat="starters">Starters</button>
+        <button class="filter" data-cat="mains">Mains</button>
+        <button class="filter" data-cat="desserts">Desserts</button>
+        <button class="filter" data-cat="drinks">Drinks</button>
+      </div>
+
+      <ul id="menuList" class="menu-list">
+      </ul>
+    </section>
+
+    <section id="reservations" class="section alt-bg">
+      <div class="container">
+        <h2>Make a Reservation</h2>
+        <form id="reservationForm" class="form-grid" autocomplete="off">
+          <label>
+            Name
+            <input type="text" id="resName" required />
+          </label>
+          <label>
+            Phone or Email
+            <input type="text" id="resContact" required />
+          </label>
+          <label>
+            Date & Time
+            <input type="datetime-local" id="resDatetime" required />
+          </label>
+          <label>
+            Guests
+            <input type="number" id="resGuests" min="1" value="2" required />
+          </label>
+          <label class="full">
+            Special Requests
+            <textarea id="resNotes" rows="3" placeholder="Allergies, seating preference..."></textarea>
+          </label>
+          <div class="form-actions full">
+            <button type="submit" class="btn">Reserve Table</button>
+            <button type="button" id="clearReservations" class="btn btn-outline">Clear Saved</button>
+          </div>
+        </form>
+
+        <div id="resSuccess" class="notice" hidden></div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+  <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80"
+       alt="Dish1" width="800" height="600" />
+  <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80"
+       alt="Dish2" width="800" height="600" />
+  <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80"
+       alt="Dish3" width="800" height="600" />
+  <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=80"
+       alt="Restaurant Interior" width="800" height="600" />
+</div>
+
+    </section>
+
+    <section id="contact" class="section alt-bg container">
+      <h2>Contact & Location</h2>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Address</strong><br/>12,Nehru Street,Chennai.</p>
+          <p><strong>Phone</strong><br/>+91 93600 14537</p>
+          <p><strong>Hours</strong><br/>Mon–Sun: 11:00 — 23:00</p>
+        </div>
+        <div>
+            <iframe 
+  title="map" 
+  src="https://www.google.com/maps?q=Chennai&output=embed">
+</iframe>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Delizioso. Made with Love</p>
+      <p class="small">Follow us: <a href="#">Instagram</a> · <a href="#">Facebook</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
